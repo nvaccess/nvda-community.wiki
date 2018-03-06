@@ -47,7 +47,7 @@ The web resources mentioned in the following list are published independently; t
  * Russian mailing list: To subscribe, send blank e-mail to nvda-rus-subscribe@tiflo.info end reply to the received message.
  * Spanish website: https://nvda.es
  * Spanish Github website: https://nvdaes.github.io
- * Spanish mailing list: To subscribe, send a blank e-mail to nvdaespanol-subscribe@yahoogroups.com
+ * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
 
