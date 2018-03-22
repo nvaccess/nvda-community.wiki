@@ -42,37 +42,41 @@ The American Foundation for the blind offers a video tutorial series that talks 
 ### Which version of Windows does NVDA support?
 
 NVDA supports the following Windows operating systems:
-* Windows XP Home/Professional/Media Center.
-* Windows Vista (all editions).
-* Windows 7 (all editions).
+* Windows 7 (all editions, requires Service Pack 1).
 * Windows 8 and 8.1 (all editions except RT).
 * Windows 10 (all editions except S and Mobile).
-* Windows Server 2003/2008/2008 R2/2012/2012 R2/2016.
+* Windows Server 2008 R2 (SP1)/2012/2012 R2/2016.
 
 ### Does NVDA support 64-bit Windows?
 Yes. NVDA supports both 32-bit and 64-bit editions of Windows.
 
 ### I want to use a touchscreen. Does NVDA support touchscreens?
-Yes. If you have NVDA 2012.3 or later installed on a Windows 8 PC with touchscreen, you can use touchscreen commands with NVDA. Note that this is a basic and experimental support.
+Yes. If you have NVDA 2012.3 or later installed on a Windows 8 PC with touchscreen, you can use touchscreen commands with NVDA.
+
+### Can I run NVDA on Windows 10 computers equipped with ARM processors?
+Yes.
 
 ## Supported synthesizers and braille displays
 
 ### What synthesizers does NVDA support?
 Besides eSpeak, NVDA supports the following synthesizers:
-* Microsoft SAPI 4, SAPI 5 and Speech Platform.
+* Microsoft SAPI 4, SAPI 5, Speech Platform and Windows OneCore (Windows 10 only).
 * Newfon.
 * Nuance Vocalizer for NvDA (driver versions 2 (Vocalizer Automotive) and 3 (Vocalizer Expressive); require purchase of license).
 * And many others.
 
 ### What braille displays does NvDA support?
-NvDA supports the following braille displays (some models allows computer braille entry):
-* Alva BC640/680.
+NvDA supports the following braille displays (some models allow computer braille entry):
+* Alva BC640/680, Satellite 544/570 and older displays via Optelec Convert Card
 * Handy Tech models (Braille Wave, Braillino, etc.).
 * Freedom Scientific PAC Mate portable displays, Focus 40/80 USB and 14/40/80 Blue.
-* Baum Vario, Pocket Vario, Super Vario and others.
+* Baum Vario, Pocket Vario, Super Vario, Vario Ultra and others.
 * APH Refreshabraille 18.
+* Orbit Reader 20.
 * HumanWare BrailleNote, Brailliant (older and Bi/B series), Braille Connect.
 * Papenmeier Braillex EL USB and serial displays (2D Screen, Trio, etc.).
+* Ecobraille
+* Eurobraille Iris, Esytime,Esys.
 * Seika versions 3, 4, 5 and Seika 80.
 * HIMS Braille Sense, Braille Edge, SyncBraille.
 * Hedo braille displays.
@@ -80,14 +84,14 @@ NvDA supports the following braille displays (some models allows computer braill
 
 For more information on NVDA and braille displays, refer to the user guide.
 
-Some braille display manufacturers such as Eurobraille built their own braille driver as an addon for NVDA. Please ask your manufacturer if he isn't listed here.
+Some braille display manufacturers built their own braille driver as an addon for NVDA. Please ask your manufacturer if it isn't listed here.
 
 ## Running NVDA
 
 ### What is the difference between installed, portable and temporary versions of NVDA?
 The installed version has no restrictions - can use a touchscreen, can be used on secure screens such as User Account Control( UAC) and can be used during logon. Portable version is useful for using on a USB flash drive. Temporary (or installer) version is useful for demonstration purposes or burning to a CD.
 
-Please see the userguide for more informations.
+Please see the user guide for more informations.
 
 ### Does NVDA provide its own tips for using a program?
 Not at this point. It is recommended that you read the manual for the program in question to find out tips for the program.
