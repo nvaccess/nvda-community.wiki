@@ -32,12 +32,16 @@ Joseph Lee has recorded a [9 part audio tutorial series](http://www.nvda-kr.org/
 ### NVDA Audio Demonstration by Michael Curran (2007)
 Michael Curran, as a developer of NVDA, has recorded a 40 minute audio demonstration of using the screen reader. He also talks about the advantages/disadvantages,how the screen reader is licenced and so on. Please note that this is now quite outdated, although much of the information is still useful. [/audio/nvda_demonstration_r380.ogg Download Michael Curran's NVDA audio demonstration [ogg vorbis]]
 
+### Training videos from AFB.
+
+AFB, in the USA, has created many tutorials with the NVDA screen reader. As more are created from the AFB they will be added to the page below. Even though the below includes videos users can download audio versions of the videos with a link provided by AFB.
+
+[AFB's learn tech database of training videos.](http://www.afb.org/info/living-with-vision-loss/using-technology/assistive-technology-videos/123)
+
 ### NVDA audio tutorials by Gene NZ
 To listen to a variety of audio tutorials on NVDA, please feel free to visit the following link 
 http://accessibilitycentral.net/nvda%20audio%20tutorials.html
 These audio tutorials have been made with new NVDA users in mind, (whether changing from another screen reader, or using NVDA for the first time). I hope others may find them useful as well.
-
-
 
 ### Google Apps Tutorials.
 
