@@ -12,19 +12,22 @@ Users are free to edit the existing articles and/or create new articles in this 
 
 ## Text Tutorials
 
-### Use Microsoft products and applicatoons with a screen reader.
+### Use Microsoft products and applications with a screen reader.
 
-The below link is a one stop resource for all of Microsoft's services and products. The page lists each application. Click the application link to see accessibility information about that application or keyboard commands for that application.
+The above and below link is a one stop resource for all of Microsoft's services and products. The page lists each application. Click the application link to see accessibility information about that application or keyboard commands for that application.
 
 [Use a screen reader with Microsoft Products.](https://support.office.com/en-us/article/use-a-screen-reader-and-keyboard-shortcuts-with-office-apps-4aba5a56-f80c-4a6b-a584-d0f415471617?ui=en-US&rs=en-US&ad=US)
 
 ### [NVDA tutorials on a variety of NVDA basics by Gene NZ.](http://accessibilitycentral.net/nvda%20tutorials.html)
+
 This webpage explains NVDA basics, and has been done from a users perspective in plain English for those new to NVDA.
 
 ### [NVDA tutorials on how to install additional NVDA components by Gene NZ.](http://accessibilitycentral.net/how%20to%20install%20additional%20nvda%20components.html)
+
 This webpage explains how to install additional components into NVDA, such as voices and plugins etc. This is designed to help those new to NVDA.
 
 ### [NVDA road tested programs.](http://accessibilitycentral.net/nvda_road_tested_programs.html) by Gene NZ
+
 This webpage is a list of categories of programs from people from the community who have tested programs with NVDA and passed this information on to me. While this list is not extensive, it may give you a guide as to which programs have been tested to date.
 
 ## Audio Tutorials
