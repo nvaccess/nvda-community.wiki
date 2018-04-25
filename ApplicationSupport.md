@@ -1,6 +1,6 @@
 # Application Support
 
-This article provides information about NVDA's support for specific applications, including answers to common questions, tips and potential issues. Unless otherwise specified, information on this page refers to the latest stable version of NVDA.
+This page provides information about NVDA's support for specific applications, including answers to common questions, tips and potential issues. Unless otherwise specified, information on this page refers to the latest stable version of NVDA.
 
 ----
 [[PageOutline(2-3,,inline)]]
@@ -12,8 +12,17 @@ Mozilla Firefox provides secure and accessible web browsing experience. [http://
 ## [Mozilla Thunderbird](http://www.getthunderbird.com/) (recommended email client)
 Mozilla Thunderbird provides the best overall email experience with NVDA. [Latest stable version](http://www.mozilla.org/en-US/thunderbird/all-older.html) is recommended.
 
-## [Adobe Flash Player](http://www.adobe.com/products/flashplayer/)
-NVDA supports accessible Flash content on the web. The latest version of Flash Player is recommended.
+## OE Classic.
+
+OE Classic is a modern email client that was built to be as simple as Outlook express used to be. Even though this is not an open source project the developer tests with NVDA. Version 2.8 was the version where accessibility started to become a major asset. There's a free version of the software and a paid version of the software that ads some features. The pro version of the software serves as the beta tests, also. Beta releases are not free but accessibility is still a major desire. 
+
+[Download the free version here.](https://www.oeclassic.com/download)
+
+## Ninite's accessible programs.
+
+Ninite has a collection of, what they believe, to be accessible programs. The list is updated by user input though so if there's a categorization error it's best to let them know about it. Otherwise, the list may never get updated.
+
+[View their accessible software page here.](https://ninite.com/accessible)
 
 ## [Microsoft Internet Explorer](http://windows.microsoft.com/en-US/internet-explorer/products/ie/home)
 NVDA supports Microsoft Internet Explorer. The latest version is recommended. The minimum supported version is 6. Accessibility has improved in more recent versions of Internet Explorer.
