@@ -50,8 +50,5 @@ The web resources mentioned in the following list are published independently; t
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
 
-NVDA-CHINESE station
-
-NVDA create Chinese station Share is committed to creating the most professional Chinese mainland websites
-
-http://www.nvdacn.com
+ * NVDA Simplified Chinese website: http://www.nvdacn.com
+ * NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
