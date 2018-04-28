@@ -52,4 +52,5 @@ The web resources mentioned in the following list are published independently; t
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
 
  * NVDA Simplified Chinese website: http://www.nvdacn.com
-NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
+NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on 
+ * NVDA Simplified Chinese news and plugins.
