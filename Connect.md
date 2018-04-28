@@ -28,6 +28,7 @@ The web resources mentioned in the following list are published independently; t
  * Czech/Slovak Blog: http://nvda-project.cz
  * Danish NVDA-usergroup:(NVDA-brugergruppen): https://nvda-brugergruppen.dk (wiki: https://www.nvda-brugergruppen.dk/mediawiki/index.php/Forside)
  * Dutch website: https://nvdanl.wordpress.com
+ * Dutch wiki: https://nvdanl.miraheze.org
  * Dutch Email List: to subscribe, send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
  * Finnish: http://groups.yahoo.com/group/nvda-finland
  * French: http://www.nvda-fr.org
@@ -51,4 +52,4 @@ The web resources mentioned in the following list are published independently; t
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
 
  * NVDA Simplified Chinese website: http://www.nvdacn.com
- * NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
+ ** NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
