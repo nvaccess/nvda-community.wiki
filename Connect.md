@@ -26,6 +26,7 @@ The web resources mentioned in the following list are published independently; t
  * Arabic website: https://www.nvda-ar.org
 * Arabic discussion list: https://groups.io/g/nvda-ar
  * Czech/Slovak Blog: http://nvda-project.cz
+ * Danish website: http://www.nvda.dk
  * Danish NVDA-usergroup:(NVDA-brugergruppen): https://nvda-brugergruppen.dk (wiki: https://www.nvda-brugergruppen.dk/mediawiki/index.php/Forside)
  * Dutch website: https://www.nvda-nl.org
  * Dutch wiki: https://wiki.nvda-nl.org
