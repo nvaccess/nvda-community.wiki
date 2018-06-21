@@ -25,9 +25,6 @@ Ninite has a collection of, what they believe, to be accessible programs. The li
 
 [View their accessible software page here.](https://ninite.com/accessible)
 
-## [Microsoft Internet Explorer](http://windows.microsoft.com/en-US/internet-explorer/products/ie/home)
-NVDA supports Microsoft Internet Explorer. The latest version is recommended. The minimum supported version is 6. Accessibility has improved in more recent versions of Internet Explorer.
-
 ## Google Chrome
 
 A faster alternative to Internet Explorer, Chrome works somewhat well with NVDA. The latest stable version is recommended for daily use, but Canary builds offer more accessibility but potential errors.
@@ -38,12 +35,11 @@ Microsoft has a wide array of accessible tools and services that work with the l
 
 [Use Microsoft products and services with a screen reader](https://support.office.com/en-us/article/use-a-screen-reader-and-keyboard-shortcuts-with-office-apps-4aba5a56-f80c-4a6b-a584-d0f415471617?ui=en-US&rs=en-US&ad=US) 
 
-## [Skype](http://www.skype.com/)
-Skype works quite well with NVDA. The latest version is strongly recommended.
-
-LibreOffice
+## LibreOffice
 
 LibreOffice is an open source office suite that currently works well with the latest version of NVDA. Accessibility is constantly being worked on so the more feedback and developers they have contributing the better it will become down the road. Below will be some accessibility resources for the program.
+
+[Download or update to the latest LibreOffice.](https://ninite.com/libreoffice/)
 
 [Their general accessibility resources wiki.](https://wiki.documentfoundation.org/Accessibility/Accessibility-dev) 
 
@@ -55,7 +51,7 @@ LibreOffice is an open source office suite that currently works well with the la
 
 [Keyboard commands for sheets.](https://help.libreoffice.org/Calc/Shortcut_Keys_for_Spreadsheets) 
 
-## [Apache OpenOffice](http://www.openoffice.org/)
+## [Apache OpenOffice](http://www.ninite.com/openoffice/)
 
 Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandonned IBM Lotus Symphony. Minimum supported version is 4.1.
 
