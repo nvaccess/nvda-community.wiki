@@ -2,6 +2,14 @@
 
 This page provides information about NVDA's support for specific applications, including answers to common questions, tips and potential issues. Unless otherwise specified, information on this page refers to the latest stable version of NVDA.
 
+## Kindle for PC.
+
+In 2017 Amazon worked with NV Access to make their Kindle software accessible without the accessibility add-on. The accessibility version is out of date. It's best to download the latest version of the program from the link below.
+
+[Download Kindle for PC here.](http://amazon.com/kindlepcdownload)
+
+[Read the Kindle for PC section in the user guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#Kindle) for more help and information.
+
 ## [Mozilla Firefox](http://www.getfirefox.com/) (recommended web browser)
 
 Mozilla Firefox provides secure and accessible web browsing experience. [http://www.mozilla.com/en-US/firefox/all-older.html Although some older versions are supported by NVDA, the latest stable version is strongly recommended.
@@ -9,6 +17,7 @@ Mozilla Firefox provides secure and accessible web browsing experience. [http://
 [View Firefox keyboard shortcuts here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
 
 ## [Mozilla Thunderbird](http://www.getthunderbird.com/) (recommended email client)
+
 Mozilla Thunderbird provides the best overall email experience with NVDA. [Latest stable version](http://www.mozilla.org/en-US/thunderbird/all-older.html) is recommended.
 
 [Basic TB shortcuts can be found here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts#w_list-of-keyboard-shortcuts)
