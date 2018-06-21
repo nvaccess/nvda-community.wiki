@@ -2,15 +2,16 @@
 
 This page provides information about NVDA's support for specific applications, including answers to common questions, tips and potential issues. Unless otherwise specified, information on this page refers to the latest stable version of NVDA.
 
-----
-[[PageOutline(2-3,,inline)]]
-----
-
 ## [Mozilla Firefox](http://www.getfirefox.com/) (recommended web browser)
+
 Mozilla Firefox provides secure and accessible web browsing experience. [http://www.mozilla.com/en-US/firefox/all-older.html Although some older versions are supported by NVDA, the latest stable version is strongly recommended.
+
+[View Firefox keyboard shortcuts here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
 
 ## [Mozilla Thunderbird](http://www.getthunderbird.com/) (recommended email client)
 Mozilla Thunderbird provides the best overall email experience with NVDA. [Latest stable version](http://www.mozilla.org/en-US/thunderbird/all-older.html) is recommended.
+
+[Basic TB shortcuts can be found here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts#w_list-of-keyboard-shortcuts)
 
 ## OE Classic.
 
@@ -28,22 +29,35 @@ Ninite has a collection of, what they believe, to be accessible programs. The li
 NVDA supports Microsoft Internet Explorer. The latest version is recommended. The minimum supported version is 6. Accessibility has improved in more recent versions of Internet Explorer.
 
 ## Google Chrome
+
 A faster alternative to Internet Explorer, Chrome works somewhat well with NVDA. The latest stable version is recommended for daily use, but Canary builds offer more accessibility but potential errors.
 
-## [Microsoft Office](http://office.microsoft.com/) (recommended office suite
-NVDA provides excellent support for Microsoft Word, Excel and Outlook, which are part of Microsoft Office. PowerPoint is currently supported, although this support is somewhat basic. Access is not yet supported. The minimum supported version is 2003, and it is recommended to use Office 2007 or later.
+## Various Microsoft software and web applications.
 
-### How can I navigate complex documents in Word or read HTML messages in Outlook?
+Microsoft has a wide array of accessible tools and services that work with the latest version of NVDA. The below link is a landing page that lists accessibility support pages to various Microsoft applications, including Office and more. You will need to select the service you want accessibility information about.
 
-In NVDA 2015.1, you can use browse mode to read Word documents containing links, headings and so on, as well as navigate through HTML messages in Outlook. Browse mode is supported in Word and Outlook 2007 or later.
-
-To use browse mode in Word or Outlook, once a document or an HTML message is opened, press NVDA+SPACE. In Word, to edit the document you are reading, press NVDA+SPACE to switch to focus mode.
+[Use Microsoft products and services with a screen reader](https://support.office.com/en-us/article/use-a-screen-reader-and-keyboard-shortcuts-with-office-apps-4aba5a56-f80c-4a6b-a584-d0f415471617?ui=en-US&rs=en-US&ad=US) 
 
 ## [Skype](http://www.skype.com/)
 Skype works quite well with NVDA. The latest version is strongly recommended.
 
+LibreOffice
+
+LibreOffice is an open source office suite that currently works well with the latest version of NVDA. Accessibility is constantly being worked on so the more feedback and developers they have contributing the better it will become down the road. Below will be some accessibility resources for the program.
+
+[Their general accessibility resources wiki.](https://wiki.documentfoundation.org/Accessibility/Accessibility-dev) 
+
+[General keyboard commands.](https://help.libreoffice.org/Writer/Shortcut_Keys_for_Writer)
+
+[How to view or change keyboard shortcuts while in the various LibreOffice applications. keyboard shortcuts.](https://help.libreoffice.org/Common/Keyboard)
+
+[Keyboard commands for writer](https://help.libreoffice.org/Writer/Shortcut_Keys_for_Writer)
+
+[Keyboard commands for sheets.](https://help.libreoffice.org/Calc/Shortcut_Keys_for_Spreadsheets) 
+
 ## [Apache OpenOffice](http://www.openoffice.org/)
-!Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandonned IBM Lotus Symphony. Minimum supported version is 4.1.
+
+Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandonned IBM Lotus Symphony. Minimum supported version is 4.1.
 
 !If you need to use older versions, follow these steps:
 !Once OpenOffice.org is installed, you will need to:
