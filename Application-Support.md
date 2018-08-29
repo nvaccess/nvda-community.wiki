@@ -1,6 +1,16 @@
 # Application Support
 
-This page provides information about NVDA's support for specific applications, including answers to common questions, tips and potential issues. Unless otherwise specified, information on this page refers to the latest stable version of NVDA.
+This page holds links to applications that work well with NVDA.
+
+## Zoom conferencing.
+
+Zoom is a conferencing application that can also double as a screen sharing application. Since Zoom has made a commitment to accessibility their software keeps getting better in regards to accessibility. Below will be links and contact emails for feedback.
+
+[Download the latest version of Zoom](https://zoom.us/download)
+
+[Zoom's main accessibility page](https://zoom.us/accessibility)
+
+[Contact Zoom's accessibility team by email.](mailto:access@zoom.us)
 
 ## Kindle for PC.
 
