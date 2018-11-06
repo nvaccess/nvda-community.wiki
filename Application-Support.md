@@ -1,6 +1,18 @@
-# Application Support
+# About this page.
 
 This page holds links to applications that work well with NVDA.
+
+## Winamp.
+
+Winamp is a media player for windows that was revised in 2018. It can now even play podcasts and rip CD's.
+
+[Download or update Winamp](https://ninite.com/winamp/)
+
+## VirtualDub
+
+VD is an open source video editor that just so happens to be accessible. The developer did not code with accessibility in mind, which is why a few controls in the preferences dialog still do not read, but this is included here because all main menus read and the program has a wide array of keyboard shortcuts.
+
+[Download Virtual Dub here.[(https://sourceforge.net/p/vdfiltermod/)
 
 ## Zoom conferencing.
 
@@ -74,19 +86,4 @@ LibreOffice is an open source office suite that currently works well with the la
 
 Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandonned IBM Lotus Symphony. Minimum supported version is 4.1.
 
-!If you need to use older versions, follow these steps:
-!Once OpenOffice.org is installed, you will need to:
- * Download and install [Java](http://www.java.com/).
- * Download and install the [Java Access Bridge](http://java.sun.com/javase/technologies/accessibility/accessbridge/).
-  * Java Access Bridge is included with Java SE Runtime Environment (JRE) Release 7 Update 6 (7u6) and later, see [this](http://docs.oracle.com/javase/7/docs/technotes/guides/access/enable_and_test.html) page for more information.
- * Enable assistive technology support in OpenOffice.org.
-  * You can do this from the Accessibility page of the Options dialog. Unfortunately, before you enable this, OpenOffice is inaccessible, which makes this task extremely difficult for a screen reader user.
-  * Alternatively, download and run [/3rdParty/OpenOffice_EnableAssistiveTechnologySupport.reg this registry patch].
-
-### I can't read the OpenOffice help or other read-only documents.
-To enable accessibility of read-only documents:
- 1. From the Tools menu, select Options.
- 2. Select Accessibility in the list of pages.
- 3. Move to the "Use text selection cursor in read-only text documents" checkbox and check it.
- 4. Press the OK button.
-
+[Download or update OpenOffice](https://ninite.com/openoffice/)
