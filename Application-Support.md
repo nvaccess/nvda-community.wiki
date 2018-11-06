@@ -12,7 +12,7 @@ Winamp is a media player for windows that was revised in 2018. It can now even p
 
 VD is an open source video editor that just so happens to be accessible. The developer did not code with accessibility in mind, which is why a few controls in the preferences dialog still do not read, but this is included here because all main menus read and the program has a wide array of keyboard shortcuts.
 
-[Download Virtual Dub here.[(https://sourceforge.net/p/vdfiltermod/)
+[Download Virtual Dub here.](https://sourceforge.net/p/vdfiltermod/)
 
 ## Zoom conferencing.
 
