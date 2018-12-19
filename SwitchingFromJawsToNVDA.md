@@ -100,7 +100,9 @@ The default in NVDA is screen layout, but you can easily switch to its version o
 
 While  reading webpages, you might notice sometimes that NVDA says "clickable", even multiple times on the same link or control.
 
-However, this is easily fixable as of version 2014.1 or later. Go to the Document Formatting dialogue, uncheck the "Report if clickable" check box and press OK. Remember to save your configuration.
+As of version 2018.4 and later, NvDA will now only say clickable once, so if you experience this issue, please upgrade your copy.
+
+You can also turn off the announcement of clickable elements entirely by going to document formatting in settings and unchecking "clickable" in the elements group.
 
 ### Find doesn't work on the web.
 
