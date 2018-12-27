@@ -70,13 +70,15 @@ Microsoft has a wide array of accessible tools and services that work with the l
 
 LibreOffice is an open source office suite that currently works well with the latest version of NVDA. Accessibility is constantly being worked on so the more feedback and developers they have contributing the better it will become down the road. Below will be some accessibility resources for the program.
 
+[Subscribe to their accessibility email list](mailto:accessibility+subscribe@global.libreoffice.org)
+
 [Download or update to the latest LibreOffice.](https://ninite.com/libreoffice/)
 
 [Their general accessibility resources wiki.](https://wiki.documentfoundation.org/Accessibility/Accessibility-dev) 
 
 [General keyboard commands.](https://help.libreoffice.org/Writer/Shortcut_Keys_for_Writer)
 
-[How to view or change keyboard shortcuts while in the various LibreOffice applications. keyboard shortcuts.](https://help.libreoffice.org/Common/Keyboard)
+[How to view or change keyboard shortcuts while in the various LibreOffice applications.](https://help.libreoffice.org/Common/Keyboard)
 
 [Keyboard commands for writer](https://help.libreoffice.org/Writer/Shortcut_Keys_for_Writer)
 
