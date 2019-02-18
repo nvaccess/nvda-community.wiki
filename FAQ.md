@@ -10,15 +10,15 @@ This article answers frequently asked questions about NVDA. If you have question
 
 ### How do I tell NVDA to start automatically when Windows starts?
 1. Press NVDA+n to bring up the NVDA menu.
-2. Open the preferences submenu and press enter on the general Settings.
-3. Activate the Automatically start NVDA after I log on to Windows checkbox, then press enter.
+2. Open the preferences submenu and press enter on Settings.
+3. From the general category, activate the Automatically start NVDA after I log on to Windows checkbox, then press enter.
 
 NVDA will now start after you log on.
 
 ### How do I make NVDA start at the Windows Logon screen?
 1. Press NVDA+n to bring up the NVDA menu.
-2. Open the preferences submenu and press enter on the general Settings.
-3. activate the Use NVDA on the Windows logon screen checkbox, then press enter.
+2. Open the preferences submenu and press enter on Settings.
+3. From the general category, activate the Use NVDA on the Windows logon screen checkbox, then press enter.
 
 ### How do I make NVDA start automatically from a USB drive when it is connected?
 Please see [wiki:RunningAutomaticallyFromAUSBDrive].
@@ -26,7 +26,7 @@ Please see [wiki:RunningAutomaticallyFromAUSBDrive].
 ## NVDA GETTING STARTED
 
 ### Is there a Getting Started guide to NVDA?
-Yes there is a Getting Started Guide attached to this page which is an edited version of parts of the user guide and is meant for new users.
+Yes. There is a Getting Started Guide attached to this page which is an edited version of parts of the user guide and is meant for new users.
 
 ### Are there additional tutorials for new NVDA users?
 Yes. Some users produced text and audio tutorials for new NVDA users.
@@ -45,7 +45,7 @@ NVDA supports the following Windows operating systems:
 * Windows 7 (all editions, requires Service Pack 1).
 * Windows 8 and 8.1 (all editions except RT).
 * Windows 10 (all editions except S and Mobile).
-* Windows Server 2008 R2 (SP1)/2012/2012 R2/2016.
+* Windows Server 2008 R2 (SP1)/2012/2012 R2/2016/2019.
 
 ### Does NVDA support 64-bit Windows?
 Yes. NVDA supports both 32-bit and 64-bit editions of Windows.
