@@ -1,3 +1,5 @@
+Originally by Brian Vogel.
+
 The ribbons in Windows, whether in File Explorer or specific programs like MS-Word or others, are really just another variant on a menu system that has as its intention making the most commonly used items “front and center” for fast access.
 
 Many of the things you already know for using a menu-driven system still apply for accessing the ribbons.  In the old-style menus you hit ALT plus the appropriate letter to drop down that menu.  In the ribbon system you hit ALT plus the appropriate letter to open a specific tab that shows the ribbon you need to access.
