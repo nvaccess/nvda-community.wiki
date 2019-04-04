@@ -45,9 +45,13 @@ The web resources mentioned in the following list are published independently; t
  * Romanian website: http://www.nvda.ro
  * Romanian mailing list: To subscribe, send an e-mail to NVDA-romanian-comunity+subscribe@googlegroups.com or you can access the link https://groups.google.com/forum/#!forum/nvda-romanian-comunity to subscribe via web.
  * Russian mailing list: To subscribe, send a blank email to nvda-rus-subscribe@tiflo.info and reply to the received message.
- * Spanish website: https://nvda.es
- * Spanish Github website: https://nvdaes.github.io
- * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
+ * Spanish community (two different teams):
+  * NVDA en español (owner: @nvda-es)
+   * Spanish website: https://nvda.es
+   * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
+  * Comunidad hispanohablante de NVDA (owner: @nvdaes)
+   * Spanish website: https://nvdaes.github.io
+   * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
 
