@@ -32,17 +32,21 @@ In 2017 Amazon worked with NV Access to make their Kindle software accessible wi
 
 [Read the Kindle for PC section in the user guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#Kindle) for more help and information.
 
-## [Mozilla Firefox](http://www.getfirefox.com/) (recommended web browser)
+## Mozilla Firefox (recommended web browser)
 
-Mozilla Firefox provides secure and accessible web browsing experience. [http://www.mozilla.com/en-US/firefox/all-older.html Although some older versions are supported by NVDA, the latest stable version is strongly recommended.
+Firefox provides a secure and accessible web browsing experience. Although some older versions are supported by NVDA, the [latest stable version](http://www.getfirefox.com/) is strongly recommended.
 
 [View Firefox keyboard shortcuts here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
 
-## [Mozilla Thunderbird](http://www.getthunderbird.com/) (recommended email client)
+## Mozilla Thunderbird.
 
-Mozilla Thunderbird provides the best overall email experience with NVDA. [Latest stable version](http://www.mozilla.org/en-US/thunderbird/all-older.html) is recommended.
+TB provides the best overall email experience with NVDA. 
+
+[Download TB for windows.](http://www.getthunderbird.com/)
 
 [Basic TB shortcuts can be found here.](https://support.mozilla.org/en-US/kb/keyboard-shortcuts#w_list-of-keyboard-shortcuts)
+
+[TB Portable.](https://portableapps.com/apps/internet/thunderbird_portable)
 
 ## OE Classic.
 
