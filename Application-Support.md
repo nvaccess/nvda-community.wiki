@@ -1,6 +1,13 @@
 # About this page.
 
 This page holds links to applications that work well with NVDA.
+## Bookworm.
+
+Bookworm is an open source, and accessible, Ebook reader for windows. It supports highlights, table of contents, notes, and more. The initial creator happens to be blind so NVDA support is widely considered.
+
+[Bookworm website](https://mush42.github.io/bookworm/)
+
+[Bookworm GitHub page.](https://github.com/mush42/bookworm)
 
 ## Winamp.
 
