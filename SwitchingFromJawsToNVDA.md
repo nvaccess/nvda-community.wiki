@@ -1,3 +1,4 @@
+<!--- Please fill out the edit message before submitting changes. Do not use this guide to promote illegal software.--->
 # Switching From JAWS To NVDA
 
 ## Introduction
