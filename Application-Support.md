@@ -97,6 +97,6 @@ LibreOffice is an open source office suite that currently works well with the la
 
 ## [Apache OpenOffice](http://www.ninite.com/openoffice/)
 
-Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandonned IBM Lotus Symphony. Minimum supported version is 4.1.
+Apache OpenOffice is an alternative office suite to Microsoft Office and is reasonably accessible. Currently, OpenOffice provides the same level of access as the now abandoned IBM Lotus Symphony. Minimum supported version is 4.1.
 
 [Download or update OpenOffice](https://ninite.com/openoffice/)
