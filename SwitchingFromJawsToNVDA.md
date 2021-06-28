@@ -13,7 +13,36 @@ The intent of this guide is not to be a comparison of JAWS and NVDA, but it is n
 
 ## A Quick Note about NVDA's Laptop Keyboard Layout
 
-Selecting the laptop keyboard layout does not automatically set the CapsLock key to act as the NVDA modifier key.  In NVDA's keyboard settings, a checkbox is provided next to the Keyboard Layout combo box to toggle this setting.  Press NVDA+control+k to open these settings.
+NVDA uses "Desktop" keyboard layout by default.  This takes advantage of the number pad (with numlock off) for review cursor and object navigation commands (more on those further down).  Laptop Keyboard layout is designed for keyboards without a number pad.  Those commands are moved to other keys, as are a number of other commands.
+
+Selecting the laptop keyboard layout does not automatically set the CapsLock key to act as the NVDA modifier key.  Keyboard layout and NVDA key can be set independently from NVDA's keyboard settings.  Checkboxes are provided to select caps lock, numpad insert, or extended insert.  Any combination of these keys can be selected regardless of the keyboard layout selected.  Press NVDA+control+k to open NVDA's keyboard layout settings.
+
+## Getting Started With NVDA
+
+The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock:
+
+* Start NVDA: Press control+alt+n
+* Exit NVDA: NVDA+Q, then enter.
+* Pause or restart speech: shift
+* Stop speech: control
+* Report window title: NVDA+t
+* Report current focus: NVDA+tab
+* Open NVDA settings: NVDA+n
+* Report time: NVDA+f12 (press twice quickly for date)
+* Toggle speak typed characters: NVDA+2
+* Toggle speak typed words: NVDA+3
+* Toggle speak command keys: NVDA+4
+* Report battery: NVDA+b
+* Toggle input help mode (read each key without performing an action): NVDA+1
+* Report status bar: NVDA+end (desktop layout) / NVDA+shift+end (laptop layout)
+* Read the current line: NVDA+up arrow (desktop keyboard layout) / NVDA+l (laptop keyboard layout)
+* Say all (Read from the current point onwards): NVDA+down arrow (desktop layout) / NVDA+a (laptop layout)
+* Report clipboard: NVDA+c
+* Read selected text: NVDA+shift+up arrow (desktop layout) / NVDA+shift+s (laptop layout)
+* Report text formatting: NVDA+f
+* Adjust speech options: NVDA+control+arrows (desktop layout) / NVDA+shift+control+arrows (laptop layout) - refer to the [Synth Settings Ring in the User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing) for more information
+* Open Elements list (similar to Jaws' links list): NVDA+f7 (Note that many single letter navigation keys such as H for heading, N for non-linked text or F for form field, are the same as used in Jaws).
+
 
 ## Note On The Insert Key.
 
