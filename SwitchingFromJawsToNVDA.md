@@ -11,15 +11,17 @@ It is not intended to be a replacement of the included user guide, rather as a m
 
 The intent of this guide is not to be a comparison of JAWS and NVDA, but it is necessary to mention some things that work differently.  In most daily situations, NVDA works just as well as JAWS, if not better in some cases.
 
-## A Quick Note about NVDA's Laptop Keyboard Layout
+## NVDA's Desktop and Laptop Keyboard Layouts
 
-NVDA uses "Desktop" keyboard layout by default.  This takes advantage of the number pad (with numlock off) for review cursor and object navigation commands (more on those further down).  Laptop Keyboard layout is designed for keyboards without a number pad.  Those commands are moved to other keys, as are a number of other commands.
+NVDA uses "Desktop" keyboard layout by default.  This layout uses the number pad (with numlock off) for review cursor and object navigation commands (more on those further down).  Laptop Keyboard layout is designed for keyboards without a number pad.  Those commands are moved to other keys, as are a number of other commands.
 
 Selecting the laptop keyboard layout does not automatically set the CapsLock key to act as the NVDA modifier key.  Keyboard layout and NVDA key can be set independently from NVDA's keyboard settings.  Checkboxes are provided to select caps lock, numpad insert, or extended insert.  Any combination of these keys can be selected regardless of the keyboard layout selected.  Press NVDA+control+k to open NVDA's keyboard layout settings.
 
 ## Getting Started With NVDA
 
-The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock:
+The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock.
+
+Most NVDA functions can be enabled or changed via the NVDA settings.  Settings, and other options, are available via NVDA's menu.  To open NVDA's menu, press NVDA+n.  To open NVDA's settings dialog directly, press NVDA+control+g.  Many settings screens have keystrokes to open them directly, such as NVDA+control+s for synthesizer, or NVDA+control+v for other voice options.
 
 * Start NVDA: Press control+alt+n
 * Exit NVDA: NVDA+Q, then enter.
@@ -27,7 +29,6 @@ The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuid
 * Stop speech: control
 * Report window title: NVDA+t
 * Report current focus: NVDA+tab
-* Open NVDA settings: NVDA+n
 * Report time: NVDA+f12 (press twice quickly for date)
 * Toggle speak typed characters: NVDA+2
 * Toggle speak typed words: NVDA+3
@@ -43,6 +44,7 @@ The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuid
 * Adjust speech options: NVDA+control+arrows (desktop layout) / NVDA+shift+control+arrows (laptop layout) - refer to the [Synth Settings Ring in the User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing) for more information
 * Open Elements list (similar to Jaws' links list): NVDA+f7 (Note that many single letter navigation keys such as H for heading, N for non-linked text or F for form field, are the same as used in Jaws).
 
+To get help for NVDA, press NVDA+n to open the menu, then H for help.  From this submenu you can access the User Guide, a quick reference of commands, history of new features and more.  These first three options open in the default web browser.  There is also more comprehensitve [Training Material available in the NV Access Shop](https://www.nvaccess.org/shop/).
 
 ## Note On The Insert Key.
 
