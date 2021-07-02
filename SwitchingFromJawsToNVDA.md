@@ -33,7 +33,7 @@ Most NVDA functions can be enabled or changed via the NVDA settings.  Settings, 
 * Toggle speak typed characters: NVDA+2
 * Toggle speak typed words: NVDA+3
 * Toggle speak command keys: NVDA+4
-* Report battery: NVDA+b
+* Report battery: NVDA+Shift+b
 * Toggle input help mode (read each key without performing an action): NVDA+1
 * Report status bar: NVDA+end (desktop layout) / NVDA+shift+end (laptop layout)
 * Read the current line: NVDA+up arrow (desktop keyboard layout) / NVDA+l (laptop keyboard layout)
