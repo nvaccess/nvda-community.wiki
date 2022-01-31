@@ -57,13 +57,13 @@ Keep this in mind the next time you're editing text while using NVDA and find yo
 
 ## Keyboard Manager / Navigation Quick Key Manager / Input Gestures
 
-NVDA has one feature to edit keystrokes, called Input Gestures.  Input Gestures is found on NVDA's "Preferences menu".  Any feature can use keystrokes, touch gestures or Braille display buttons.  When Input Gestures is loaded, the focus starts in a tree view.  Use the arrows or first letter navigation to locate categories and options inside categories.  Alternatively, press SHIFT+TAB or ALT+F to move to the filter edit, and type the name of the feature to find.  Any feature can have multiple gestures defined, or none.  When adding a gesture, you can add the gesture for the current keyboard layout only, or all layouts.
+NVDA has one feature to edit keystrokes, called Input Gestures.  Input Gestures is found on NVDA's "Preferences menu".  Any feature can use keystrokes, touch gestures or Braille display buttons.  When Input Gestures is loaded, the focus starts in a tree view.  Use the arrows or first letter navigation to locate categories and options inside categories.  Alternatively, press SHIFT+TAB or ALT+F to move to the filter edit field and type the name of the feature to find.  Any feature can have multiple gestures defined, or none.  When adding a gesture, you can add the gesture for the current keyboard layout only, or all layouts.
 
 ## Alternative Synthesizers
 
-Windows OneCore voices, included in Windows 10, is used by NVDA as the default synthesizer in Windows 10.  Windows OneCore voices are responsive, natural-sounding and available in many languages.  To add extra voices install a new language in Windows 10 itself, including the language pack.  Variants of a language, such as "English (United Kingdom)" and "English (United States)" each include different voices.
+Windows OneCore voices, included in Windows 10, is used by NVDA as the default synthesizer in Windows 10.  Windows OneCore voices are responsive, natural-sounding and available in many languages.  To add extra voices, install a new language in Windows 10 itself, including the language pack.  Variants of a language, such as "English (United Kingdom)" and "English (United States)" each include different voices.
 
-The eSpeak NG synthesizer is also included with NVDA.  It is used as the default in Windows 8.1 and earlier. Like NVDA itself, eSpeak NG is also free and open-source, which is one of the reasons for its inclusion. Another being the sheer amount of languages it can speak.
+The eSpeak NG synthesizer is also included with NVDA.  It is used as the default in Windows 8.1 and earlier. Like NVDA itself, eSpeak NG is also free and open source, which is one of the reasons for its inclusion. Another being the sheer number of languages it can speak.
 
 Both Windows OneCore Voices, and eSpeak NG, have access to features such as "rate boost", enabling the speech rate to effectively be doubled.  You can also press SHIFT to pause, and continue, speaking, instead of CONTROL which simply stops speech.
 
@@ -83,13 +83,13 @@ If you still cannot find the perfect voice for you, the [Extra Voices page](http
 
 ## Using a specific sound card / audio device
 
-Jaws has a "Sound cards" option in its utilities, which allows setting which audio device speech comes through.  NVDA has a similar option in the Synthesizer dialog.  Press NVDA+control+s to open the dialog directly, TAB to the second option which is "Audio Output Device".  This is a drop-down list with the audio devices available.  Select the desired device with the arrow keys.  The third option in this dialog box is "Ducking".  This controls whether NVDA lowers ("Ducks") the volume of sounds from other programs (eg music or YouTube videos).  Ducking can be "Always" (while NVDA is running), only while NVDA is outputting speech and sounds, or never.
+Jaws has a "Sound cards" option in its utilities, which allows setting which audio device speech comes through.  NVDA has a similar option in the Synthesizer dialog.  Press NVDA+control+s to open the dialog directly, TAB to the second option which is "Audio Output Device".  This is a drop-down list with the audio devices available.  Select the desired device with the arrow keys.  The third option in this dialog box is "Ducking".  This controls whether NVDA lowers ("Ducks") the volume of sounds from other programs (e.g., music or YouTube videos).  Ducking can be "Always" (while NVDA is running), only while NVDA is outputting speech and sounds, or never.
 
 ## Terminology
 
-Most of the time, both NVDA and JAWS share a lot of the same terminology to describe controls e.g. radio buttons, combo boxes, checkboxes etc.
+Most of the time, both NVDA and JAWS share a lot of the same terminology to describe controls e.g., radio buttons, combo boxes, checkboxes etc.
 
-One notable difference is that NVDA differentiates between single and multi-line edit fields, and will also tell you if a field is "protected" (anything you type will be replaced by asterisks).  It will also alert you if text is selected in a field when you tab over to it.  If so, typing will replace the highlighted text.
+One notable difference is that NVDA differentiates between single and multi-line edit fields and will also tell you if a field is "protected" (anything you type will be replaced by asterisks).  It will also alert you if text is selected in a field when you tab over to it.  If so, typing will replace the highlighted text.
 
 NVDA  refers to the different languages a speech synthesizer can speak as voices, and the different voices supported by your synthesizer as variants.
 
@@ -99,7 +99,7 @@ NVDA has various cursors to aid in navigating Windows and applications, similar 
 
 The PC cursor in NVDA's documentation is referred to as the system focus and system caret.
 
-The equivalent to the JAWS cursor is a combination of object navigation, the review cursor and the various review modes; such as  Document review, object review and Screen Review. The Screen Review function is the one perhaps most similar to the JAWS cursor.  However, it is beneficial to become familiar with all of these. You will find thorough, easy to understand instructions in the user guide, or the [Basic Training for NVDA](https://www.nvaccess.org/product/basic-training-for-nvda-ebook/) ($30 AUD).
+The equivalent to the JAWS cursor is a combination of object navigation, the review cursor and the various review modes, such as  Document review, object review and Screen Review. The Screen Review function is the one perhaps most similar to the JAWS cursor.  However, it is beneficial to become familiar with all of these. You will find thorough, easy to understand instructions in the user guide, or the [Basic Training for NVDA](https://www.nvaccess.org/product/basic-training-for-nvda-ebook/) ($30 AUD).
 
 Unlike JAWS, you don't have to switch between the PC and JAWS cursor equivalents as the numpad is reserved exclusively for working with the JAWS cursor like functions.
 
@@ -111,13 +111,13 @@ However, if you simply want to activate the current object you are focused on wh
 
 NVDA does not provide a dialog to access the notification area, as this is accessible natively.  Press WINDOWS+B to access the notification area.  To move between notification area items, either use the arrow keys or press the first letter of an item.  Pressing the spacebar on an icon is the same as left-clicking the mouse.  Pressing enter is the same as double-clicking the left mouse button (there is no distinction between these in Windows 10).  Pressing the applications key or shift+f10 to open the context menu for an item.
 
-If the first item in the notification area is "Notification chevron button", Windows is not set to show all icons.  Press ENTER or spacebar to open this and then arrow through the items.  To set Windows to always show all notification area icons, open "notification area" windows settings, or "select which icons appear on the taskbar", and ensure "Always show all icons in the notification area" is checked.
+If the first item in the notification area is "Notification chevron button", Windows is not set to show all icons.  Press ENTER or spacebar to open this and then arrow through the items.  To set Windows to always show all notification area icons, open "notification area" windows settings, or "select which icons appear on the taskbar” and ensure "Always show all icons in the notification area" is checked.
 
 If you prefer to have a dialog you can access with NVDA+F11, there is a "SysTrayList" add-on available in the [Add-ons website](https://addons.nvda-project.org/index.en.html).
 
 ### Accessing the ribbon
 
-Microsoft Office 2007 replaced the menu and toolbars with a "ribbon".  Like the notification area, these are accessible so NVDA does not provide a "virtual ribbon" replacement.  Microsoft has a page on [Using the keyboard to work with the ribbon](https://support.office.com/en-us/article/use-the-keyboard-to-work-with-the-ribbon-954cd3f7-2f77-4983-978d-c09b20e31f0e).  Essentially press ALT or ALT+letter to access individual ribbons.  Press CONTROL+LEFT and RIGHT ARROWS to move between groups within the current ribbon (eg Clipboard, font, paragraph, etc in Word's Home ribbon).  Press TAB to move between individual items in each ribbon and spacebar or enter to activate the current ribbon item.  The Ribbon also includes "tell me".  Press alt+q, type the command or feature you would like to access, use the arrow keys to select it from the list and enter to activate it.
+Microsoft Office 2007 replaced the menu and toolbars with a "ribbon".  Like the notification area, these are accessible, so NVDA does not provide a "virtual ribbon" replacement.  Microsoft has a page on [Using the keyboard to work with the ribbon](https://support.office.com/en-us/article/use-the-keyboard-to-work-with-the-ribbon-954cd3f7-2f77-4983-978d-c09b20e31f0e).  Essentially press ALT or ALT+letter to access individual ribbons.  Press CONTROL+LEFT and RIGHT ARROWS to move between groups within the current ribbon (e.g., Clipboard, font, paragraph, etc in Word's Home ribbon).  Press TAB to move between individual items in each ribbon and spacebar or enter to activate the current ribbon item.  The Ribbon also includes "tell me".  Press alt+q, type the command or feature you would like to access, use the arrow keys to select it from the list and enter to activate it.
 
 ### Progress bar announcement
 
@@ -141,7 +141,7 @@ Following are some common issues you may encounter when browsing the web with NV
 
 ### Why Is Everything On One Line?
 
-In case you are unaware, JAWS has two modes for displaying webpages or other documents using the virtual cursor; simple layout and screen layout.  Simple layout is the default, which displays content in a linear fashion - putting each link or control on its own line.  Screen layout formats the content similar to how it's displayed on screen.
+In case you are unaware, JAWS has two modes for displaying webpages or other documents using the virtual cursor: simple layout and screen layout.  Simple layout is the default, which displays content in a linear fashion - putting each link or control on its own line.  Screen layout formats the content similar to how it's displayed on screen.
 
 The default in NVDA is screen layout, but you can easily switch to its version of simple layout by pressing NVDA+V while in browse mode. This will turn Screen layout off. Be sure to save your configuration after making this change with NVDA+CTRL+c.
 
@@ -155,7 +155,7 @@ You can also turn off the announcement of clickable elements entirely by going t
 
 ### Find doesn't work on the web.
 
-While JAWS is loaded, pressing ctrl+f in Internet Explorer or Firefox brings up the JAWS Find dialogue rather than activating the browser's built-in find command.  This is to allow you to search for text using the virtual cursor.  The regular find command will search for the next occurrence of the entered text, but will not move the virtual cursor to that location.  This is due to how screen readers interact with web pages.
+While JAWS is loaded, pressing ctrl+f in Internet Explorer or Firefox brings up the JAWS Find dialogue rather than activating the browser's built-in find command.  This is to allow you to search for text using the virtual cursor.  The regular find command will search for the next occurrence of the entered text but will not move the virtual cursor to that location.  This is due to how screen readers interact with web pages.
 
 NVDA has its own find command to search in browse mode, but it has not been tied to CTRL+F, so pressing that shortcut key calls up the browser's find command, hence find not working as expected.
 
@@ -199,7 +199,7 @@ There is an [NVDA Developer Guide](https://www.nvaccess.org/files/nvda/documenta
 
 ## Screen Shade
 
-From version 2019.3, NVDA includes an equivalent to JAWS' Screen Shade feature called Screen Curtain, which will blacken the screen. By default it is not assigned to a keystroke, but you can assign one from the input gestures dialogue. See the users guide for details on how to do this.
+From version 2019.3, NVDA includes an equivalent to JAWS' Screen Shade feature called Screen Curtain, which will blacken the screen. By default, it is not assigned to a keystroke, but you can assign one from the input gestures dialogue. See the user guide for details on how to do this.
 
 Activating the command once will enable or disable the screen curtain until you restart your computer, whereas doing so twice quickly will enable it permanently until you disable it. You can also toggle it in the vision category in Settings. 
 
@@ -211,7 +211,7 @@ In 2015, Christopher Toth and Tyler Spivey released a free add-on to allow NVDA 
 
 NVDA can use configuration profiles, which make it possible to configure certain settings to be applied only when using a program. This is done by creating an app-specific configuration profile. To create an app-specific profile, open the Configuration Profiles dialogue while using the app in question. To open the dialogue, hit NVDA+N, to bring up the NVDA menu. arrow down until you hear configuration profiles and press enter, or press NVDA+control+P.  
 
-When the dialogue opens, select New, and select "current application" when asked when to use this profile.  Any changes made to NVDA settings (eg synthesizer, speech rate or punctuation level) are applied to this profile.
+When the dialogue opens, select New, and select "current application" when asked when to use this profile.  Any changes made to NVDA settings (e.g., synthesizer, speech rate or punctuation level) are applied to this profile.
 
 ### Alternate say all
 
