@@ -13,9 +13,9 @@ The intent of this guide is not to be a comparison of JAWS and NVDA, but it is n
 
 ## NVDA's Desktop and Laptop Keyboard Layouts
 
-NVDA uses "Desktop" keyboard layout by default.  This layout uses the number pad (with numlock off) for review cursor and object navigation commands (more on those further down).  Laptop Keyboard layout is designed for keyboards without a number pad.  Those commands are moved to other keys, as are a number of other commands.
+NVDA uses "Desktop" keyboard layout by default.  This layout uses the number pad (with Num Lock off) for review cursor and object navigation commands (more on those further down).  Laptop Keyboard layout is designed for keyboards without a number pad.  Those commands are moved to other keys, as are a number of other commands.
 
-Selecting the laptop keyboard layout does not automatically set the CapsLock key to act as the NVDA modifier key.  Keyboard layout and NVDA key can be set independently from NVDA's keyboard settings.  Checkboxes are provided to select caps lock, numpad insert, or extended insert.  Any combination of these keys can be selected regardless of the keyboard layout selected.  Press NVDA+control+k to open NVDA's keyboard layout settings.
+Selecting the laptop keyboard layout does not automatically set the Caps Lock key to act as the NVDA modifier key.  Keyboard layout and NVDA key can be set independently from NVDA's keyboard settings.  Checkboxes are provided to select caps lock, numpad insert, or extended insert.  Any combination of these keys can be selected regardless of the keyboard layout selected.  Press NVDA+control+k to open NVDA's keyboard layout settings.
 
 ## Getting Started With NVDA
 
@@ -44,7 +44,7 @@ Most NVDA functions can be enabled or changed via the NVDA settings.  Settings, 
 * Adjust speech options: NVDA+control+arrows (desktop layout) / NVDA+shift+control+arrows (laptop layout) - refer to the [Synth Settings Ring in the User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing) for more information
 * Open Elements list (similar to Jaws' links list): NVDA+f7 (Note that many single letter navigation keys such as H for heading, N for non-linked text or F for form field, are the same as used in Jaws).
 
-To get help for NVDA, press NVDA+n to open the menu, then H for help.  From this submenu you can access the User Guide, a quick reference of commands, history of new features and more.  These first three options open in the default web browser.  There is also more comprehensitve [Training Material available in the NV Access Shop](https://www.nvaccess.org/shop/).
+To get help for NVDA, press NVDA+n to open the menu, then H for help.  From this submenu you can access the User Guide, a quick reference of commands, history of new features and more.  These first three options open in the default web browser.  There is also more comprehensive [Training Material available in the NV Access Shop](https://www.nvaccess.org/shop/).
 
 ## Note On The Insert Key.
 
@@ -81,9 +81,9 @@ See the section entitled "Scripts" for information about NVDA add-ons.
 
 If you still cannot find the perfect voice for you, the [Extra Voices page](http://community.nvda-project.org/wiki/ExtraVoices) lists several other speech synthesizers (both free and paid you can use instead.
 
-## Using a specific soundcard / audio device
+## Using a specific sound card / audio device
 
-Jaws has a "Soundcards" option in its utilities, which allows setting which audio device speech comes through.  NVDA has a similar option in the Syntheisizer dialog.  Press NVDA+control+s to open the dialog directly, TAB to the second option which is "Audio Output Device".  This is a drop-down list with the audio devices available.  Select the desired device with the arrow keys.  The third option in this dialog box is "Ducking".  This controls whether NVDA lowers ("Ducks") the volume of sounds from other programs (eg music or YouTube videos).  Ducking can be "Always" (while NVDA is running), only while NVDA is outputting speech and sounds, or never.
+Jaws has a "Sound cards" option in its utilities, which allows setting which audio device speech comes through.  NVDA has a similar option in the Synthesizer dialog.  Press NVDA+control+s to open the dialog directly, TAB to the second option which is "Audio Output Device".  This is a drop-down list with the audio devices available.  Select the desired device with the arrow keys.  The third option in this dialog box is "Ducking".  This controls whether NVDA lowers ("Ducks") the volume of sounds from other programs (eg music or YouTube videos).  Ducking can be "Always" (while NVDA is running), only while NVDA is outputting speech and sounds, or never.
 
 ## Terminology
 
@@ -125,7 +125,7 @@ JAWS has only single type of progress bar announcement E.G speaking the percenta
 
 ### Accessing characters and emoji
 
-Jaws has a command INSERT+4 to select symbols.  In NVDA INSERT+4 (assuming INSERT is your NVDA modifier key) toggle speak command keys, which reports when non-alphanumeric keys, such as spacebar or arrows are pressed.  To select special characters can be done in different ways in many programs.  For instance, press CONTROL+ALT+E to type a Euro symbol in Word.  The insert symbol functionality in Word (ALT+N, then U) is accessible, although some of the symbols listed in the "more symbols" dialog are not read correctly in all versions of Word.  Similarly, the "charmap" program in Windows itself allows any symbol from any font to be inserted.  Again, not all characters are completely described.
+Jaws has a command INSERT+4 to select symbols.  In NVDA INSERT+4 (assuming INSERT is your NVDA modifier key) toggle speak command keys, which reports when non-alphanumeric keys, such as spacebar or arrows are pressed.  To select special characters can be done in different ways in many programs.  For instance, press CONTROL+ALT+E to type a Euro symbol in Word.  The insert symbol functionality in Word (ALT+N, then U) is accessible, although some of the symbols listed in the "more symbols" dialog are not read correctly in all versions of Word.  Similarly, the "Character Map" program in Windows itself allows any symbol from any font to be inserted.  Again, not all characters are completely described.
 
 The Windows 10 Emoji window is accessible.  Press WINDOWS+. (WINDOWS+full stop).  Press TAB to move to the categories, select a category then press enter.  Press SHIFT+TAB to move to the list of emoji for that category, use the arrows to move between the available emoji and enter to insert the current emoji into text.  Press escape when done.
 
@@ -149,7 +149,7 @@ The default in NVDA is screen layout, but you can easily switch to its version o
 
 While reading webpages, you might notice sometimes that NVDA says "clickable", even multiple times on the same link or control.
 
-As of version 2018.4 and later, NvDA will now only say clickable once, so if you experience this issue, please upgrade your copy. Because there is no cost associated with upgrading, NV Access recommends always using the latest stable release of NVDA.
+As of version 2018.4 and later, NVDA will now only say clickable once, so if you experience this issue, please upgrade your copy. Because there is no cost associated with upgrading, NV Access recommends always using the latest stable release of NVDA.
 
 You can also turn off the announcement of clickable elements entirely by going to document formatting in settings (NVDA+control+d) and unchecking "clickable" in the elements group.
 
@@ -221,12 +221,12 @@ Here are the steps.
 
 1. Open the configurations profile from the main NVDA menu. Press NVDA, N, then arrow down to configuration profiles.
 2. Create a new profile by tabbing to the *new* button or press alt, N.
-3. After you name your profile, tab to the profile usage radio butttons. arrow down until you hear "say all". Hit *OK* 
+3. After you name your profile, tab to the profile usage radio buttons. arrow down until you hear "say all". Hit *OK* 
 
 while this profile is active, you need to complete the process by configuring the synthesizer while the say all profile is active.
 
 ## Missing Info
 
-This guide is a community driven project and is ever expanding. If you have some experience of both JAWS and NVDA and think something's missing, feel free to add a section or revise out of date info. Spelling and grammar corrections are of course welcome. Please note that a Github account is required.
+This guide is a community driven project and is ever expanding. If you have some experience of both JAWS and NVDA and think something's missing, feel free to add a section or revise out of date info. Spelling and grammar corrections are of course welcome. Please note that a GitHub account is required.
 
 After Editing, please  preview your changes and  fill in the edit summary box before submitting.
