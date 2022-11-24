@@ -28,7 +28,9 @@ Note:
 The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by the NVDA project team.
 
  * Arabic website: https://www.nvda-ar.org
-* Arabic discussion list: https://groups.io/g/nvda-ar
+ * Arabic discussion list: https://groups.io/g/nvda-ar
+ * Chinese (Simplified): NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
+ It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
  * Czech/Slovak Blog: http://nvda-project.cz
  * Danish website: http://www.nvda.dk
  * Danish Email list: http://www.freelists.org/list/nvdadk
@@ -53,15 +55,15 @@ The web resources mentioned in the following list are published independently; t
  * Romanian mailing list: To subscribe, send an e-mail to NVDA-romanian-comunity+subscribe@googlegroups.com or you can access the link https://groups.google.com/forum/#!forum/nvda-romanian-comunity to subscribe via web.
  * Russian mailing list: To subscribe, send a blank email to nvda-rus-subscribe@tiflo.info and reply to the received message.
  * Spanish community (two different teams):
-  * NVDA en español (owner: [@nvda-es](https://github.com/nvda-es))
-   * Spanish website: https://nvda.es
-   * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
-  * Comunidad hispanohablante de NVDA (owner: [@nvdaes](https://github.com/nvdaes))
-   * Spanish website: https://nvdaes.github.io
-   * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
+    * NVDA en español (owner: [@nvda-es](https://github.com/nvda-es))
+        * Spanish website: https://nvda.es
+        * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
+    * Comunidad hispanohablante de NVDA (owner: [@nvdaes](https://github.com/nvdaes))
+        * Spanish website: https://nvdaes.github.io
+        * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
  * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
+ * Ukrainian:
+    * Telegram channel with the publication of addons translated into Ukrainian and news about new versions in Ukrainian: [https://t.me/nvdaukr](https://t.me/nvdaukr)
+    * Telegram group to discuss any questions about NVDA: [https://t.me/nvdaukrchat](https://t.me/nvdaukrchat)
 
- * NVDA Simplified Chinese website: http://www.nvdacn.com
- * NVDA Simplified Chinese Website is the official website of NVDA China Mainland. It provides the latest tutorials on 
-NVDA Simplified Chinese news and plugins.
