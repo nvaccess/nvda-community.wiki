@@ -27,32 +27,40 @@ Note:
 
 The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by the NVDA project team.
 
- * Arabic website: https://www.nvda-ar.org
- * Arabic discussion list: https://groups.io/g/nvda-ar
+ * Arabic:
+    * Arabic website: https://www.nvda-ar.org
+    * Arabic discussion list: https://groups.io/g/nvda-ar
  * Chinese (Simplified): NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
  It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
  * Czech/Slovak Blog: http://nvda-project.cz
- * Danish website: http://www.nvda.dk
- * Danish Email list: http://www.freelists.org/list/nvdadk
- * Danish NVDA Facebook group: http://www.facebook.com/home.php?#!/group.php?gid=126483014066763&ref=ts
- * Dutch website: https://www.nvda-nl.org
- * Dutch wiki: https://wiki.nvda-nl.org
- * Dutch Email List: to subscribe, send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
+ * Danish:
+    * Danish website: http://www.nvda.dk
+    * Danish Email list: http://www.freelists.org/list/nvdadk
+    * Danish NVDA Facebook group: http://www.facebook.com/home.php?#!/group.php?gid=126483014066763&ref=ts
+ * Dutch:
+    * Dutch website: https://www.nvda-nl.org
+    * Dutch wiki: https://wiki.nvda-nl.org
+    * Dutch Email List: to subscribe, send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
  * Finnish: http://groups.yahoo.com/group/nvda-finland
- * French: http://www.nvda-fr.org
- * French E-mail List: to subscribe, send a blank e-mail to nvda-fr+subscribe@groups.io and reply to the received message.
- * German: https://www.facebook.com/groups/1899444343635975/?fref=nf
- * German Email List: to subscribe, send a blank email to nvda-german-subscribe@ml4free.de with "subscribe" in the subject line.
- * Hungarian: http://www.nvda.hu
- * Hungarian Email List: http://nvda.hu/mailman/listinfo/lista_nvda.hu
+ * French:
+    * French website: http://www.nvda-fr.org
+    * French E-mail List: to subscribe, send a blank e-mail to nvda-fr+subscribe@groups.io and reply to the received message.
+ * German:
+    * German Facebook group: https://www.facebook.com/groups/1899444343635975/?fref=nf
+    * German Email List: to subscribe, send a blank email to nvda-german-subscribe@ml4free.de with "subscribe" in the subject line.
+ * Hungarian:
+    * Hungarian website: http://www.nvda.hu
+    * Hungarian Email List: http://nvda.hu/mailman/listinfo/lista_nvda.hu
  * Italian: http://www.nvda.it
- * Japanese website: http://www.nvda.jp/
- * Japanese mailing list: Send a blank message to nvda-japanese-users+subscribe@googlegroups.com with subscribe as the subject line.
+ * Japanese:
+    * Japanese website: http://www.nvda.jp/
+    * Japanese mailing list: Send a blank message to nvda-japanese-users+subscribe@googlegroups.com with subscribe as the subject line.
  * Korean users forum on Facebook: https://www.facebook.com/groups/nvdakr
  * Polish: http://www.nvda.pl
  * Portuguese mailing list: to subscribe, send a blank email to nvdaemportugues+subscribe@googlegroups.com. Note that this list was formerly on Yahoo Groups.
- * Romanian website: http://www.nvda.ro
- * Romanian mailing list: To subscribe, send an e-mail to NVDA-romanian-comunity+subscribe@googlegroups.com or you can access the link https://groups.google.com/forum/#!forum/nvda-romanian-comunity to subscribe via web.
+ * Romanian:
+    * Romanian website: http://www.nvda.ro
+    * Romanian mailing list: To subscribe, send an e-mail to NVDA-romanian-comunity+subscribe@googlegroups.com or you can access the link https://groups.google.com/forum/#!forum/nvda-romanian-comunity to subscribe via web.
  * Russian mailing list: To subscribe, send a blank email to nvda-rus-subscribe@tiflo.info and reply to the received message.
  * Spanish community (two different teams):
     * NVDA en español (owner: [@nvda-es](https://github.com/nvda-es))
@@ -62,9 +70,9 @@ The web resources mentioned in the following list are published independently; t
         * Spanish website: https://nvdaes.github.io
         * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
- * Turkey:
-        * NVDA Turkey Web page: https://nvdatr.com/
-        * Turkish Mailing list Groups.io page: https://groups.io/g/NVDATR or to join, send an email to: [NVDATR+subscribe@groups.io](mailto:NVDATR%2Bsubscribe@groups.io)
+ * Turkish:
+    * NVDA Turkey Web page: https://nvdatr.com/
+    * Turkish Mailing list Groups.io page: https://groups.io/g/NVDATR or to join, send an email to: [NVDATR+subscribe@groups.io](mailto:NVDATR%2Bsubscribe@groups.io)
  * Ukrainian:
     * Telegram channel with the publication of addons translated into Ukrainian and news about new versions in Ukrainian: [https://t.me/nvdaukr](https://t.me/nvdaukr)
     * Telegram group to discuss any questions about NVDA: [https://t.me/nvdaukrchat](https://t.me/nvdaukrchat)
