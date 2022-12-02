@@ -62,7 +62,9 @@ The web resources mentioned in the following list are published independently; t
         * Spanish website: https://nvdaes.github.io
         * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
  * Swedish mailing list: To subscribe send a blank email to nvda-request@smartlist.nu putting subscribe in the subject line.
- * Turkish mailing list: http://groups.yahoo.com/group/nvda_tr
+ * Turkey:
+        * NVDA Turkey Web page: https://nvdatr.com/
+        * Turkish Mailing list Groups.io page: https://groups.io/g/NVDATR or to join, send an email to: [NVDATR+subscribe@groups.io](mailto:NVDATR%2Bsubscribe@groups.io)
  * Ukrainian:
     * Telegram channel with the publication of addons translated into Ukrainian and news about new versions in Ukrainian: [https://t.me/nvdaukr](https://t.me/nvdaukr)
     * Telegram group to discuss any questions about NVDA: [https://t.me/nvdaukrchat](https://t.me/nvdaukrchat)
