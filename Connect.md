@@ -54,6 +54,9 @@ The web resources mentioned in the following list are published independently; t
  * Japanese:
     * Japanese website: http://www.nvda.jp/
     * Japanese mailing list: Send a blank message to nvda-japanese-users+subscribe@googlegroups.com with subscribe as the subject line.
+ * Kazakh
+    * Kazakhstani Telegram channel for receiving news about new versions of NVDA and news from the NV Access website:[t.me/nvdakz](http://t.me/nvdakz)
+    * Telegram group where Kazakh users can ask their questions and get help: [t.me/nvdakzchat](http://t.me/nvdakzchat)
  * Korean users forum on Facebook: https://www.facebook.com/groups/nvdakr
  * Polish: http://www.nvda.pl
  * Portuguese mailing list: to subscribe, send a blank email to nvdaemportugues+subscribe@googlegroups.com. Note that this list was formerly on Yahoo Groups.
