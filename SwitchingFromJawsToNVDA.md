@@ -153,13 +153,15 @@ As of version 2018.4 and later, NVDA will now only say clickable once, so if you
 
 You can also turn off the announcement of clickable elements entirely by going to document formatting in settings (NVDA+control+d) and unchecking "clickable" in the elements group.
 
-### Find doesn't work on the web.
+### Searching (or "Find" doesn't work on the web).
 
 While JAWS is loaded, pressing ctrl+f in Internet Explorer or Firefox brings up the JAWS Find dialogue rather than activating the browser's built-in find command.  This is to allow you to search for text using the virtual cursor.  The regular find command will search for the next occurrence of the entered text but will not move the virtual cursor to that location.  This is due to how screen readers interact with web pages.
 
 NVDA has its own find command to search in browse mode, but it has not been tied to CTRL+F, so pressing that shortcut key calls up the browser's find command, hence find not working as expected.
 
-To bring up NVDA's find dialogue, press ctrl+NVDA+F.  Type in what you wish to find then press enter.
+To bring up NVDA's find dialogue, press NVDA+control+F.  Type in what you wish to find then press enter.
+
+NVDA's find next command is NVDA+f3.  NVDA's find previous command is NVDA+shift+f3.
 
 ### No commands to view forms and headings?
 
