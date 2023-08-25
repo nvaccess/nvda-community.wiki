@@ -34,9 +34,9 @@ The web resources mentioned in the following list are published independently; t
  It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
  * Czech/Slovak Blog: http://nvda-project.cz
  * Danish:
-    * Danish website: http://www.nvda.dk
+    * Danish website: https://www.nvda.dk
     * Danish Email list: http://www.freelists.org/list/nvdadk
-    * Danish NVDA Facebook group: http://www.facebook.com/home.php?#!/group.php?gid=126483014066763&ref=ts
+    * Danish NVDA Facebook group: https://www.facebook.com/groups/925586388266758
  * Dutch:
     * Dutch website: https://www.nvda-nl.org
     * Dutch wiki: https://wiki.nvda-nl.org or send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
