@@ -1,26 +1,22 @@
 [][[# Connect with the NVDA Community
 
-## Official project resources
-
-### Gitter Chat Room
-If you would like to text chat with the developers or other NVDA users directly, other than sending -emails, you may wish to join the [NVDA chat room on Gitter](https://gitter.im/nvaccess/NVDA). It is the chat room that has been set up for discussions of all issues related to NVDA. Also, you may share tips and personal stories about using NVDA, and you may ask relevant questions after reviewing the website and product documentation, or feel free to chat about more expected features and/or bug fixes.
-NV Access is not active in the gitter channel and should be contacted through other channels (eg GitHub).
-
-If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
-
-## Other Community Sites, Blogs and Email Lists
-
-### International users' mailing List (English)
+## International users' mailing List (English)
 
 To join the users' list, send a blank email to: 
 nvda+subscribe@groups.io.
 
 You can also visit [the homepage](https://nvda.groups.io/g/nvda) of the users' email list where you can subscribe, search and read list archives.
 
-### English language Facebook group
+## English language Facebook group
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
 
-### Resources for specific languages
+## Gitter Chat Room
+If you would like to text chat with the developers or other NVDA users directly, other than sending -emails, you may wish to join the [NVDA chat room on Gitter](https://gitter.im/nvaccess/NVDA). It is the chat room that has been set up for discussions of all issues related to NVDA. Also, you may share tips and personal stories about using NVDA, and you may ask relevant questions after reviewing the website and product documentation, or feel free to chat about more expected features and/or bug fixes.
+NV Access is not active in the gitter channel and should be contacted through other channels (eg GitHub).
+
+If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
+
+## Resources for specific languages
 Since the creation of NVDA, the community has created a number of independent websites, blogs and mailing lists to discuss all issues related to NVDA in their native languages. The following list shows those web resources in alphabetical order.
 
 Note:
