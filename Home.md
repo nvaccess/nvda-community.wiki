@@ -1,1 +1,1 @@
-Welcome to the nvda-community wiki!
+This has moved to [the main NVDA repository wiki](https://github.com/nvaccess/nvda/wiki)
