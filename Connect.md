@@ -1,4 +1,4 @@
-[][[# Connect with the NVDA Community
+# Connect with the NVDA Community
 
 ## International users' mailing List (English)
 
